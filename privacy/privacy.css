@@ -1,0 +1,37 @@
+.home_header__B3P8D {
+  position: sticky;
+  background: var(--black);
+}
+
+.privacy-policy {
+  max-width: 50rem;
+  margin-inline: auto;
+  padding: clamp(3rem, 9vw, 8rem) var(--edge);
+}
+
+.privacy-policy .privacy-label {
+  margin-bottom: 1.25rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.privacy-policy h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(3rem, 8vw, 6.5rem);
+}
+
+.privacy-policy p + p {
+  margin-top: 1.25rem;
+}
+
+.privacy-policy p:not(.privacy-label) {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+.privacy-policy a {
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
