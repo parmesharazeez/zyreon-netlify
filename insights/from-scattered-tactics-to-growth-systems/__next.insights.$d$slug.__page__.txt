@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"static/chunks/898-5361821f48eb94d6.js"
+3:"static/chunks/320-9b1009fc42be55fb.js"
+4:"static/chunks/360-e0b9f3bfba98d19d.js"
+5:"static/chunks/app/layout-73492280e2321299.js"
+6:I[3400,["898","$2","320","$3","360","$4","177","$5"],"default"]
+7:I[4994,[],""]
+8:I[3968,[],""]
+9:I[2204,["898","$2","320","$3","360","$4","177","$5"],"default"]
+12:"static/chunks/app/insights/%5Bslug%5D/page-683a668c43579dc9.js"
+13:I[7655,["898","$2","358","$12"],""]
+14:I[4180,["898","$2","358","$12"],"default"]
+18:"ViewportBoundary"
+19:I[9211,[],"$18"]
+1a:"MetadataBoundary"
+1b:I[9211,[],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[9762,[],"IconMark"]
+:HL["/_next/static/css/6140a46ab8e4e0d7.css","style"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"children":[["$","header",null,{"className":"article-head","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"label","children":"Growth Systems"}],["$","h1",null,{"children":"Replacing random acts of marketing with one cohesive engine"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":"October 2026"}],["$","span",null,{"children":"·"}],["$","span",null,{"children":"4 min read"}]]}]]}]}],["$","section",null,{"className":"article-body band--seam","children":["$","div",null,{"className":"wrap","style":{"paddingTop":"36px"},"children":[["$","div",null,{"className":"prose","children":[["$","blockquote",null,{"children":"When content, brand positioning, and pipeline share one plan, every ounce of effort reinforces the rest."}],[["$","p","0",{"children":"Most growing brands run marketing in fragments: someone posts on social, someone else tweaks landing pages, and sales improvises outreach in a separate inbox. Effort goes up while clarity drops."}],["$","p","1",{"children":"Connecting message, audience, and purpose into one growth system removes that friction. Insights from real sales conversations sharpen content; resonant content warms outbound; clear pages convert attention without pushy tactics."}],["$","p","2",{"children":"That is how small, ambitious teams create outsized impact without burning out."}]],["$","h2",null,{"children":"Key takeaways"}],["$","ul",null,{"children":[["$","li","Feed real client questions directly back into your content and copy.",{"children":"Feed real client questions directly back into your content and copy."}],["$","li","Keep one clean journey from discovery to assessment to partnership.",{"children":"Keep one clean journey from discovery to assessment to partnership."}],["$","li","Instrument what actually builds trust and pipeline, then double down.",{"children":"Instrument what actually builds trust and pipeline, then double down."}]]}]]}],["$","div",null,{"className":"article-foot","children":[["$","$L13",null,{"className":"link-arrow","href":"/insights","children":[["$","$L14",null,{"iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left","size":14,"aria-hidden":"true"}],"All journal essays"]}],"$L15"]}]]}]}]]}],null,"$L16"]}],"p":"$@17","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"from-scattered-tactics-to-growth-systems","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"insights","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6140a46ab8e4e0d7.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_f90d3a __variable_bb8db8 __variable_c923fa h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","className":"flex-grow","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F6F4EE"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Replacing random acts of marketing with one cohesive engine | Zyreon"}],["$","meta","1",{"name":"description","content":"When content, brand positioning, and pipeline share one plan, every ounce of effort reinforces the rest."}],["$","meta","2",{"property":"og:title","content":"Zyreon — Brand Marketing & Growth Agency"}],["$","meta","3",{"property":"og:description","content":"Strategy meets creativity. Brand positioning, audience growth, and conversion systems designed to transform lives and build lasting trust."}],["$","meta","4",{"property":"og:site_name","content":"Zyreon"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Zyreon — Brand Marketing & Growth Agency"}],["$","meta","8",{"name":"twitter:description","content":"Strategy meets creativity. Brand positioning, audience growth, and conversion systems designed to transform lives and build lasting trust."}],["$","link","9",{"rel":"icon","href":"/assets/favicon.png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/assets/favicon.png"}],["$","$L1d","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$b"}},"u":"$@1f","b":"kQcJtUqEs6w_fwtqYQVAZ"}
+20:I[9211,[],"OutletBoundary"]
+15:["$","$L13",null,{"className":"btn btn--accent","href":"/contact","children":["Start brand diagnostic",["$","$L14",null,{"iconNode":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]],"className":"lucide-arrow-up-right","size":15,"aria-hidden":"true"}]]}]
+16:["$","$L20",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+b:300
+21:null
+1f:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1e:"$undefined"
+17:"$undefined"
